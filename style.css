@@ -1,0 +1,181 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+header {
+  background: #064b2d;
+  color: white;
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #064b2d, #a51d2d);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  margin: 20px;
+}
+
+.hero p {
+  margin: 15px;
+  line-height: 1.6;
+}
+
+.tag {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffd700;
+  color: #064b2d;
+  padding: 14px 25px;
+  margin-top: 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+section:not(.hero) {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h2 {
+  color: #064b2d;
+  margin-bottom: 25px;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 260px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #ccc;
+}
+
+.card h3 {
+  color: #a51d2d;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #064b2d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  background: #064b2d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  line-height: 2;
+}
+
+/* Christmas decorations */
+
+body {
+  background-color: #f5f7f4;
+}
+
+.hero {
+  background:
+    linear-gradient(
+      rgba(0, 50, 25, 0.88),
+      rgba(100, 0, 15, 0.85)
+    ),
+    url("https://images.unsplash.com/photo-1512389142860-9c449e58a543");
+  background-size: cover;
+  background-position: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  color: #ffd700;
+  font-size: 42px;
+  text-shadow: 2px 2px 5px black;
+}
+
+.card {
+  border-top: 5px solid #d4af37;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+button:hover {
+  background: #b51f32;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+footer {
+  border-top: 4px solid #ffd700;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 6px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .plans {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
